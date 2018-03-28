@@ -1,5 +1,5 @@
 # Blocks
-This mod is divided into 7 different modules based on time periods and catagories which are
+This mod is divided into 7 different modules based on time periods and catagories, which are
 * Vanilla module
 * Gunpowder module
 * World War 1 module
@@ -32,3 +32,32 @@ A reinforced version of sand (Metal Casing)
 * Hardness = 2.5
 * Resistance = 140
 
+**Reinforced Stone**  
+A reinforced version of stone (Metal Casing)
+* Hardness = 2.5
+* Resistance = 140
+
+**Reinforced Stone Bricks**  
+A reinforced version of Stone Bricks (Metal Casing)  
+* Hardness = 2.5
+* Resistance = 140  
+
+**Reinforced Iron Block**  
+A reinforced version of Iron Blocks (Metal Casing)  
+* Hardness = 2.5
+* Resistance = 175  
+
+**Reinforced Gold Block**  
+A reinforced version of Gold Blocks (Metal Casing)  
+* Hardness = 2.5
+* Resistance = 175
+
+**Reinforced Glass (Non-Seamless Version)**  
+A reinforced version of glass with a different texture (No Casing)  
+* Hardness = 6
+* Resistance = 48  
+
+**Reinforced Glass (Seamless Version)**  
+A reinforced version of glass with connected textures (No Casing)  
+* Hardness = 6
+* Resistance = 48
