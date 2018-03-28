@@ -61,3 +61,21 @@ A reinforced version of glass with a different texture (No Casing)
 A reinforced version of glass with connected textures (No Casing)  
 * Hardness = 6
 * Resistance = 48
+
+**Reinforced Button**  
+A reinforced version of a button  
+* Hardness = 2.5
+* Resistance = 35  
+
+**Basic Camo Block**  
+Right on this block with another block to give it that texture  
+
+**Pervious Concrete**  
+Decoration block, no function or crafting recipe  
+
+**Glass Concrete**  
+Decoration block, no function or crafting recipe  
+
+##Gunpowder Module##  
+
+
