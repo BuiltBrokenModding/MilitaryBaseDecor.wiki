@@ -76,6 +76,5 @@ Decoration block, no function or crafting recipe
 **Glass Concrete**  
 Decoration block, no function or crafting recipe  
 
-##Gunpowder Module##  
-
+## Gunpowder Module Blocks  
 
